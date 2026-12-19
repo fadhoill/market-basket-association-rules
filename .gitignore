@@ -10,4 +10,7 @@ wheels/
 .venv
 
 data/Online Retail.csv
-data/Online Retail.xlsx
+
+
+/outputs
+
